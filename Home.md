@@ -56,15 +56,18 @@ What are the softwares required to run the BPPRC site? [Linux]
 
 * Settings.py file
 
-`DATABASES = { `<br/>
-     `'default': { `<br/>
+    `DATABASES = { `<br/>
+         `'default': { `<br/>
          `'ENGINE': 'django.db.backends.postgresql_psycopg2',` <br/>
          `'NAME': 'dbname', `<br/>
          `'USER': 'postgres', `<br/>
          `'PASSWORD': 'postgres', `<br/>
          `'HOST': '', `<br/>
          `'PORT': '', `<br/>
-   `}` <br/>
-`}` <br/>
+       `}` <br/>
+     `}` <br/>
+
+
+3. 
 
    
